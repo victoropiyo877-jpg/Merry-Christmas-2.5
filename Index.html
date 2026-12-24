@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #24070f, #501526, #092c20);
+  color: #fff;
+  font-family: Georgia, serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow-x: hidden;
+  padding: 25px;
+}
+
+.snow {
+  position: fixed;
+  top: -10px;
+  color: white;
+  animation: fall linear infinite;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh) rotate(360deg); }
+}
+
+.container {
+  max-width: 550px;
+  width: 100%;
+  padding: 35px 22px;
+  border: 1px solid #d5ad62;
+  border-radius: 20px;
+  background: rgba(25, 5, 13, 0.78);
+  box-shadow: 0 0 35px #d5ad6240;
+  animation: appear 2s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(25px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+  color: #e6c477;
+  font-size: clamp(30px, 8vw, 42px);
+  margin-bottom: 15px;
+}
+
+.heart {
+  color: #e64b68;
+  font-size: 35px;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.25); }
+}
+
+.subtitle {
+  color: #f1dcae;
+  margin-bottom: 28px;
+  font-style: italic;
+}
+
+button {
+  background: linear-gradient(135deg, #d5ad62, #f5d994);
+  border: none;
+  padding: 14px 28px;
+  border-radius: 30px;
+  font-size: 16px;
+  color: #3b1420;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 0 20px #e6c477;
+}
+
+#letter {
+  display: none;
+  margin-top: 30px;
+  line-height: 1.9;
+  color: #f8e9cf;
+  text-align: left;
+  animation: appear 1.5s ease;
+}
+
+#letter h2 {
+  text-align: center;
+  color: #e6c477;
+  margin-bottom: 18px;
+}
+
+.signature {
+  text-align: center;
+  color: #e6c477;
+  margin-top: 22px;
+  font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="heart">❤️</div>
+
+  <h1>Merry Christmas,<br>Malala NY aina</h1>
+
+  <p class="subtitle">
+    A little Christmas surprise, just for you ✨
+  </p>
+
+  <button onclick="openLetter()">
+    Open Your Christmas Letter 🎄
+  </button>
+
+  <div id="letter">
+    <h2>A Little Message For You ❤️</h2>
+
+    <p>
+      Merry Christmas, Malala. ❤️
+    </p>
+
+    <p>
+      Even though we somehow lost touch and life
+      took us in different directions, I want you
+      to know that I still deeply care about you.
+    </p>
+
+    <p>
+      Some people remain special regardless of
+      how much time passes, and you'll always
+      be someone I genuinely wish the best for.
+    </p>
+
+    <p>
+      I hope this Christmas brings you happiness,
+      peace, beautiful memories and countless
+      reasons to smile.
+    </p>
+
+    <p>
+      I wish you success in everything you pursue
+      and nothing but good things in the journey
+      ahead. You deserve happiness, always.
+    </p>
+
+    <p>
+      Take care of yourself, and never forget
+      that someone out here genuinely wishes
+      you well. ❤️
+    </p>
+
+    <div class="signature">
+      Merry Christmas once again. 🎄✨
+    </div>
+  </div>
+</div>
+
+<script>
+function openLetter() {
+  const letter = document.getElementById("letter");
+  letter.style.display = "block";
+  document.querySelector("button").style.display = "none";
+}
+
+for (let i = 0; i < 45; i++) {
+  let snow = document.createElement("div");
+  snow.className = "snow";
+  snow.innerHTML = "❄";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.animationDuration = (4 + Math.random() * 8) + "s";
+  snow.style.animationDelay = Math.random() * 8 + "s";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
